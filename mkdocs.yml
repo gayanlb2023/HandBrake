@@ -1,0 +1,10 @@
+
+site_name: HandBrake
+theme:
+  name: material  # optional
+nav:
+  - Home: index.md
+  - Installing HandBrake: Installing-HandBrake.md
+  - Converting Video: Converting-Video.md
+  - Adjusting Settings: Adjusting-Settings.md
+  - Troubleshooting: Troubleshooting.md
